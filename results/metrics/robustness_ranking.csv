@@ -1,12 +1,12 @@
 Model,Accuracy Degradation (pp),Macro F1 Degradation (pp)
-ResNet18 (fine-tuned),1.54,1.38
-CNN + Augmentation,1.98,2.53
+ResNet18 (fine-tuned),1.51,1.22
+CNN + Augmentation,1.64,2.03
 Linear SVM,3.23,3.01
 Logistic Regression,3.7,3.53
 Random Forest,3.77,5.77
 SVM,3.92,5.3
-CNN,4.05,5.4
 MLP,4.11,4.37
 PCA + SVM,4.16,5.62
+CNN,4.52,3.41
 Gradient Boosting,5.05,6.47
 KNN,5.48,5.41

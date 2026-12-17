@@ -37,7 +37,7 @@ A comparative study of **11 machine-learning and deep-learning models** on the [
 [RAF-DB](http://www.whdeng.cn/RAF/model1.html) (Real-world Affective Faces Database), basic-emotion subset: **15,339 aligned 100×100 face images**, 7 expressions (Surprise, Fear, Disgust, Happiness, Sadness, Anger, Neutral), official split of 12,271 training and 3,068 test images. The classes are strongly imbalanced (Happiness is about 39 % of the images, Fear about 2 %), so **macro-F1** is reported next to accuracy.
 
 <p align="center">
-  <img src="docs/images/dataset_samples.png" width="85%" alt="One example per expression">
+  <img src="results/graphs/dataset_samples.png" width="85%" alt="One example per expression">
 </p>
 
 > **The dataset is not included in this repository** (it has its own license: non-commercial research use). Request it from the authors and see [Getting started](#getting-started) for the expected folder layout.
@@ -140,7 +140,6 @@ These are **posed expressions**, which are easier than spontaneous ones, and the
 ├── results/
 │   ├── metrics/                             # CSV tables (test results, robustness, audit, ...)
 │   └── graphs/                              # PNG figures
-├── docs/images/                             # images used in this README
 ├── requirements.txt
 └── README.md
 ```

@@ -1,0 +1,14 @@
+# Data and generated files (too big or licensed: do not commit)
+dataset/
+models/
+*.pkl
+*.pth
+
+# Python / Jupyter / IDE
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.idea/
+.vscode/
+.DS_Store

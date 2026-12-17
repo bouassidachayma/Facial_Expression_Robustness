@@ -1,0 +1,3 @@
+,Training images,Accuracy,Macro Precision,Macro Recall,Macro F1
+Full training split,9816.0,0.7613,0.7124,0.6251,0.6545
+Cleaned training split,9484.0,0.7568,0.719,0.6206,0.6504

@@ -1,0 +1,23 @@
+# Core
+numpy
+pandas
+scikit-learn
+joblib
+pillow
+tqdm
+
+# Plots
+matplotlib
+seaborn
+
+# Computer vision (cv2.FaceDetectorYN needs OpenCV 4.5.4 or newer)
+opencv-python
+
+# Deep learning (CPU or GPU build; see https://pytorch.org for the right command for your GPU)
+torch
+torchvision
+
+# Notebook
+jupyterlab
+ipykernel
+ipywidgets

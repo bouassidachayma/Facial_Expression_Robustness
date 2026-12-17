@@ -1,0 +1,7 @@
+,images
+Unreadable files removed (train + test),0
+Training: unusable (blank) images,3
+Training: duplicate extra copies,27
+Training: duplicates with conflicting labels,0
+Training: also present in the test set (leakage),14
+Test: images that also appear in the training set,15

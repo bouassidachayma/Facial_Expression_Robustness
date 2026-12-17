@@ -1,0 +1,9 @@
+,Train (original split),Train (used),Validation,Test
+Surprise,1032,1032,258,329
+Fear,225,225,56,74
+Disgust,574,574,143,160
+Happiness,3817,3817,955,1185
+Sadness,1585,1585,397,478
+Anger,564,564,141,162
+Neutral,2019,2019,505,680
+TOTAL,9816,9816,2455,3068
